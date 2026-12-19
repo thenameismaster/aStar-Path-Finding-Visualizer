@@ -1,0 +1,30 @@
+name: ProPrompter
+options:
+  bundleIdPrefix: com.proprompter
+  deploymentTarget:
+    iOS: "18.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    DEVELOPMENT_TEAM: "" # set your Apple Team ID here or in Xcode > Signing
+    CODE_SIGN_STYLE: Automatic
+targets:
+  ProPrompter:
+    type: application
+    platform: iOS
+    sources: [ProPrompter]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.proprompter.app
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIRequiresFullScreen: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_NSCameraUsageDescription: "ProPrompter records video while you read your script."
+        INFOPLIST_KEY_NSMicrophoneUsageDescription: "ProPrompter records audio with your video."
+        INFOPLIST_KEY_NSSpeechRecognitionUsageDescription: "Voice-follow scrolls your script as you speak."
+        INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription: "ProPrompter saves your recordings to Photos."
+        INFOPLIST_KEY_UIFileSharingEnabled: YES
+        INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace: YES
+        INFOPLIST_KEY_UIStatusBarHidden: YES
